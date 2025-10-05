@@ -1,6 +1,6 @@
 # Prerequisites
 *.d
-
+*.obsidian
 # Object files
 *.o
 *.ko
